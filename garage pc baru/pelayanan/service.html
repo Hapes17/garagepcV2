@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servis, Cleaning &amp; Diagnostik — GARAGE PC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/global.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="../index.html" class="brand"><span class="brand__mark">GP</span><span>GARAGE PC</span></a>
+      <button class="nav-toggle" aria-label="Buka Menu"><span></span><span></span><span></span></button>
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Beranda</a>
+        <a href="../tentang.html" class="nav-link">Tentang</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown__trigger is-active" type="button">
+            Pelayanan
+            <svg class="nav-dropdown__chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 4.5L6 8L9.5 4.5" /></svg>
+          </button>
+          <div class="nav-dropdown__panel">
+            <a href="index.html" class="dropdown-item"><span class="dropdown-item__title">Ringkasan Layanan</span><span class="dropdown-item__desc">Seluruh kapabilitas workshop kami</span></a>
+            <a href="rakit-pc.html" class="dropdown-item"><span class="dropdown-item__title">Rakit PC Custom</span><span class="dropdown-item__desc">Simulasi spesifikasi & estimasi daya</span></a>
+            <a href="katalog.html" class="dropdown-item"><span class="dropdown-item__title">Katalog Hardware</span><span class="dropdown-item__desc">Komponen kurasi & rig siap pakai</span></a>
+            <a href="service.html" class="dropdown-item"><span class="dropdown-item__title">Servis & Diagnostik</span><span class="dropdown-item__desc">Deep cleaning, repasting & repair</span></a>
+          </div>
+        </div>
+        <a href="../kontak.html" class="nav-link">Kontak</a>
+        <a href="rakit-pc.html" class="btn btn--primary">Simulasi Rakit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container page-header__grid">
+        <div>
+          <span class="eyebrow">Technical Care</span>
+          <h1>Diagnostik Akurat, Perawatan Standar Lab.</h1>
+        </div>
+        <p>
+          Suhu tinggi, BSOD, atau kipas berisik menurunkan usia komponen. Kami mengembalikan stabilitas sistem Anda tanpa tebak-tebakan.
+        </p>
+      </div>
+    </section>
+
+    <!-- Service Pricing Table + Booking Form -->
+    <section class="section">
+      <div class="container workspace-layout">
+        <div>
+          <span class="eyebrow">Daftar Paket Servis</span>
+          <h2 style="margin-bottom:28px;">Transparansi Tarif &amp; Estimasi Waktu.</h2>
+
+          <div class="card" style="padding:0;overflow:hidden;margin-bottom:40px;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Paket Layanan</th>
+                  <th>Cakupan Pengerjaan</th>
+                  <th>Estimasi</th>
+                  <th>Tarif</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Deep Cleaning &amp; Repaste</strong></td>
+                  <td>Bongkar kipas/radiator, pembersihan debu ESD, ganti pasta CPU (Kryonaut / PTM7950).</td>
+                  <td class="mono">2 — 3 Jam</td>
+                  <td class="mono" style="color:var(--accent);">Rp 250.000</td>
+                </tr>
+                <tr>
+                  <td><strong>GPU Thermal Overhaul</strong></td>
+                  <td>Ganti thermal paste GPU + thermal pad VRAM/VRM presisi sesuai ketebalan pabrikan.</td>
+                  <td class="mono">3 — 4 Jam</td>
+                  <td class="mono" style="color:var(--accent);">Rp 450.000</td>
+                </tr>
+                <tr>
+                  <td><strong>Full System Diagnostics</strong></td>
+                  <td>Uji PSU rail, MemTest86, pengecekan motherboard/BIOS, isolasi penyebab crash/no-display.</td>
+                  <td class="mono">1 Hari Kerja</td>
+                  <td class="mono" style="color:var(--accent);">Rp 200.000</td>
+                </tr>
+                <tr>
+                  <td><strong>Re-Cabling &amp; Airflow Tune</strong></td>
+                  <td>Penataan ulang kabel kompartemen belakang + optimasi kurva kipas BIOS.</td>
+                  <td class="mono">3 — 5 Jam</td>
+                  <td class="mono" style="color:var(--accent);">Rp 350.000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- FAQ Accordion -->
+          <span class="eyebrow">Pertanyaan Teknis</span>
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button">
+              Apakah data di SSD/HDD aman saat servis?
+              <span class="font-mono" style="color:var(--accent);">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>Aman. Kami tidak memformat atau mengakses penyimpanan data Anda kecuali Anda meminta instalasi ulang OS atau kloning drive secara tertulis.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button">
+              Apakah tersedia layanan jemput-antar unit?
+              <span class="font-mono" style="color:var(--accent);">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>Tersedia untuk area Jabodetabek menggunakan kurir internal berpengalaman dengan pengemasan busa anti-benturan.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-trigger" type="button">
+              Apakah servis mendapat garansi pengerjaan?
+              <span class="font-mono" style="color:var(--accent);">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>Seluruh pekerjaan repasting, pemasangan komponen, dan perbaikan sistem dilindungi garansi pengerjaan 30 hari.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Panel -->
+        <aside class="card sticky-panel">
+          <span class="eyebrow">Reservasi Meja Uji</span>
+          <h3 style="margin-bottom:20px;">Booking Servis</h3>
+          <form id="serviceForm">
+            <div class="form-group">
+              <label class="form-label" for="srvNama">Nama Anda</label>
+              <input type="text" id="srvNama" class="form-control" placeholder="Nama lengkap" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="srvPaket">Pilih Paket</label>
+              <select id="srvPaket" class="form-select">
+                <option value="Deep Cleaning & Repaste (Rp 250.000)">Deep Cleaning &amp; Repaste (Rp 250.000)</option>
+                <option value="GPU Thermal Overhaul (Rp 450.000)">GPU Thermal Overhaul (Rp 450.000)</option>
+                <option value="Full System Diagnostics (Rp 200.000)">Full System Diagnostics (Rp 200.000)</option>
+                <option value="Re-Cabling & Airflow Tune (Rp 350.000)">Re-Cabling &amp; Airflow Tune (Rp 350.000)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="srvKeluhan">Gejala / Spesifikasi Singkat</label>
+              <textarea id="srvKeluhan" class="form-control" placeholder="Contoh: PC mati mendadak saat main game, suhu CPU 95°C..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Konfirmasi Jadwal via WhatsApp</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="../index.html" class="brand"><span class="brand__mark">GP</span><span>GARAGE PC</span></a>
+          <p class="footer__desc">Workshop rakit PC custom, kurasi hardware kelas atas, dan pusat diagnostik komputer dengan standar presisi industrial.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Navigasi</h4>
+          <div class="footer__links">
+            <a href="../index.html">Beranda</a>
+            <a href="../tentang.html">Tentang Kami</a>
+            <a href="../kontak.html">Kontak &amp; Lokasi</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Pelayanan</h4>
+          <div class="footer__links">
+            <a href="index.html">Semua Layanan</a>
+            <a href="rakit-pc.html">Simulasi Rakit PC</a>
+            <a href="katalog.html">Katalog Hardware</a>
+            <a href="service.html">Servis &amp; Diagnostik</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Workshop</h4>
+          <p class="footer__meta">Jl. Kemang Raya No. 48B, Blok Industrial<br />Jakarta Selatan 12730</p>
+          <p class="footer__meta font-mono" style="margin-top:12px;color:var(--accent);">+62 812-3456-7890</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 GARAGE PC ATELIER. ALL RIGHTS RESERVED.</span>
+        <span>BUILT WITH PRECISION // SERIAL GP-01</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

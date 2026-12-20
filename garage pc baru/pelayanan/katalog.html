@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Hardware &amp; Pre-Built — GARAGE PC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/global.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="../index.html" class="brand"><span class="brand__mark">GP</span><span>GARAGE PC</span></a>
+      <button class="nav-toggle" aria-label="Buka Menu"><span></span><span></span><span></span></button>
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Beranda</a>
+        <a href="../tentang.html" class="nav-link">Tentang</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown__trigger is-active" type="button">
+            Pelayanan
+            <svg class="nav-dropdown__chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 4.5L6 8L9.5 4.5" /></svg>
+          </button>
+          <div class="nav-dropdown__panel">
+            <a href="index.html" class="dropdown-item"><span class="dropdown-item__title">Ringkasan Layanan</span><span class="dropdown-item__desc">Seluruh kapabilitas workshop kami</span></a>
+            <a href="rakit-pc.html" class="dropdown-item"><span class="dropdown-item__title">Rakit PC Custom</span><span class="dropdown-item__desc">Simulasi spesifikasi & estimasi daya</span></a>
+            <a href="katalog.html" class="dropdown-item"><span class="dropdown-item__title">Katalog Hardware</span><span class="dropdown-item__desc">Komponen kurasi & rig siap pakai</span></a>
+            <a href="service.html" class="dropdown-item"><span class="dropdown-item__title">Servis & Diagnostik</span><span class="dropdown-item__desc">Deep cleaning, repasting & repair</span></a>
+          </div>
+        </div>
+        <a href="../kontak.html" class="nav-link">Kontak</a>
+        <a href="rakit-pc.html" class="btn btn--primary">Simulasi Rakit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container page-header__grid">
+        <div>
+          <span class="eyebrow">Kurasi Hardware</span>
+          <h1>Katalog Komponen &amp; Signature Rigs.</h1>
+        </div>
+        <p>
+          Semua unit dan komponen bergaransi resmi distributor Indonesia. Klik detail untuk memeriksa spesifikasi lengkap atau menanyakan ketersediaan stok.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filter & Search -->
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button class="filter-pill is-active" data-filter="all">Semua</button>
+            <button class="filter-pill" data-filter="prebuilt">Signature PC</button>
+            <button class="filter-pill" data-filter="gpu">Graphics Card</button>
+            <button class="filter-pill" data-filter="cpu">Processor</button>
+            <button class="filter-pill" data-filter="case">Chassis</button>
+          </div>
+          <input type="search" id="catalogSearch" class="form-control" style="max-width:280px;" placeholder="Cari seri, RTX, Ryzen..." />
+        </div>
+
+        <!-- Product Grid -->
+        <div class="catalog-grid">
+          <article class="product-card" data-category="prebuilt" data-sku="GP-RIG-001" data-title="MONOLITH PRO WORKSTATION" data-price="Rp 64.500.000" data-specs="Ryzen 9 9950X • RTX 5090 32GB • 64GB DDR5 6000MHz • 2TB Gen5 NVMe • Fractal North XL Charcoal • Seasonic Vertex 1200W Platinum">
+            <div class="product-card__img">
+              <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80" alt="Monolith Pro Workstation" />
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__sku">SKU: GP-RIG-001 // PRE-BUILT</span>
+              <h3 class="product-card__title">MONOLITH PRO WORKSTATION</h3>
+              <p class="product-card__specs">Ryzen 9 9950X • RTX 5090 32GB<br />64GB DDR5 • 2TB Gen5 NVMe</p>
+              <div class="product-card__footer">
+                <span class="price">Rp 64.500.000</span>
+                <button class="btn btn--outline" data-modal-trigger>Detail</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="prebuilt" data-sku="GP-RIG-002" data-title="OBSIDIAN SFF COMPACT" data-price="Rp 32.900.000" data-specs="Ryzen 7 9800X3D • RTX 5070 Ti 16GB • 32GB DDR5 6000MHz • 2TB NVMe • FormD T1 CNC Aluminum • Corsair SF850 Platinum">
+            <div class="product-card__img">
+              <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=800&q=80" alt="Obsidian SFF Compact" />
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__sku">SKU: GP-RIG-002 // PRE-BUILT</span>
+              <h3 class="product-card__title">OBSIDIAN SFF COMPACT</h3>
+              <p class="product-card__specs">Ryzen 7 9800X3D • RTX 5070 Ti<br />32GB DDR5 • CNC Aluminum 10L</p>
+              <div class="product-card__footer">
+                <span class="price">Rp 32.900.000</span>
+                <button class="btn btn--outline" data-modal-trigger>Detail</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="gpu" data-sku="GP-GPU-5080" data-title="ASUS ProArt RTX 5080 16GB OC" data-price="Rp 21.800.000" data-specs="16GB GDDR7 • 2.5-Slot Stealth Shroud • Axial-tech Triple Fan • Garansi Resmi 3 Tahun">
+            <div class="product-card__img">
+              <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=800&q=80" alt="RTX 5080 ProArt" />
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__sku">SKU: GP-GPU-5080 // GPU</span>
+              <h3 class="product-card__title">ASUS ProArt RTX 5080 16GB OC</h3>
+              <p class="product-card__specs">16GB GDDR7 • 2.5-Slot Minimalist<br />Zero-RGB Matte Brass Accent</p>
+              <div class="product-card__footer">
+                <span class="price">Rp 21.800.000</span>
+                <button class="btn btn--outline" data-modal-trigger>Detail</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cpu" data-sku="GP-CPU-98X3D" data-title="AMD Ryzen 7 9800X3D" data-price="Rp 8.450.000" data-specs="8 Cores / 16 Threads • 104MB 3D V-Cache • Boost 5.2GHz • Socket AM5 • TDP 120W">
+            <div class="product-card__img">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="AMD Ryzen 7 9800X3D" />
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__sku">SKU: GP-CPU-98X3D // CPU</span>
+              <h3 class="product-card__title">AMD Ryzen 7 9800X3D</h3>
+              <p class="product-card__specs">8C/16T • 3D V-Cache 104MB<br />Socket AM5 • 120W TDP</p>
+              <div class="product-card__footer">
+                <span class="price">Rp 8.450.000</span>
+                <button class="btn btn--outline" data-modal-trigger>Detail</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="case" data-sku="GP-CAS-NXL" data-title="Fractal Design North XL Charcoal" data-price="Rp 3.150.000" data-specs="Front Walnut Wood Slats • Mesh Side Panel • Mendukung Radiator 360mm & GPU 413mm • Brass Accents">
+            <div class="product-card__img">
+              <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=800&q=80" alt="Fractal North XL" />
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__sku">SKU: GP-CAS-NXL // CHASSIS</span>
+              <h3 class="product-card__title">Fractal Design North XL</h3>
+              <p class="product-card__specs">Walnut Front • High-Airflow Mesh<br />E-ATX Ready • Brass Details</p>
+              <div class="product-card__footer">
+                <span class="price">Rp 3.150.000</span>
+                <button class="btn btn--outline" data-modal-trigger>Detail</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="cpu" data-sku="GP-CPU-285K" data-title="Intel Core Ultra 9 285K" data-price="Rp 9.850.000" data-specs="24 Cores (8P + 16E) • Boost 5.7GHz • Socket LGA1851 • Integrated NPU untuk akselerasi AI">
+            <div class="product-card__img">
+              <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="Intel Core Ultra 9" />
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__sku">SKU: GP-CPU-285K // CPU</span>
+              <h3 class="product-card__title">Intel Core Ultra 9 285K</h3>
+              <p class="product-card__specs">24 Cores • Up to 5.7GHz<br />LGA1851 • Productivity Flagship</p>
+              <div class="product-card__footer">
+                <span class="price">Rp 9.850.000</span>
+                <button class="btn btn--outline" data-modal-trigger>Detail</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Spec Detail Modal -->
+  <div class="modal-backdrop" id="specModal">
+    <div class="modal">
+      <button class="modal__close" aria-label="Tutup">✕</button>
+      <span class="font-mono" id="modalSku" style="font-size:0.72rem;color:var(--accent);"></span>
+      <h3 id="modalTitle" style="margin:8px 0 16px;"></h3>
+      <p id="modalSpecs" class="font-mono" style="font-size:0.82rem;line-height:1.8;padding:16px;background:var(--bg-primary);border:var(--border);border-radius:var(--radius-sm);"></p>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:24px;flex-wrap:wrap;gap:14px;">
+        <div>
+          <span style="display:block;font-size:0.72rem;color:var(--text-muted);">HARGA ESTIMASI</span>
+          <span id="modalPrice" class="price" style="font-size:1.25rem;"></span>
+        </div>
+        <a id="modalWaBtn" href="#" target="_blank" class="btn btn--primary">Tanya Stok via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="../index.html" class="brand"><span class="brand__mark">GP</span><span>GARAGE PC</span></a>
+          <p class="footer__desc">Workshop rakit PC custom, kurasi hardware kelas atas, dan pusat diagnostik komputer dengan standar presisi industrial.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Navigasi</h4>
+          <div class="footer__links">
+            <a href="../index.html">Beranda</a>
+            <a href="../tentang.html">Tentang Kami</a>
+            <a href="../kontak.html">Kontak &amp; Lokasi</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Pelayanan</h4>
+          <div class="footer__links">
+            <a href="index.html">Semua Layanan</a>
+            <a href="rakit-pc.html">Simulasi Rakit PC</a>
+            <a href="katalog.html">Katalog Hardware</a>
+            <a href="service.html">Servis &amp; Diagnostik</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Workshop</h4>
+          <p class="footer__meta">Jl. Kemang Raya No. 48B, Blok Industrial<br />Jakarta Selatan 12730</p>
+          <p class="footer__meta font-mono" style="margin-top:12px;color:var(--accent);">+62 812-3456-7890</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 GARAGE PC ATELIER. ALL RIGHTS RESERVED.</span>
+        <span>BUILT WITH PRECISION // SERIAL GP-01</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

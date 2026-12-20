@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GARAGE PC — Bespoke PC Building, Hardware Atelier &amp; Technical Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">GP</span>
+        <span>GARAGE PC</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Buka Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link is-active">Beranda</a>
+        <a href="tentang.html" class="nav-link">Tentang</a>
+
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown__trigger" type="button">
+            Pelayanan
+            <svg class="nav-dropdown__chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M2.5 4.5L6 8L9.5 4.5" />
+            </svg>
+          </button>
+          <div class="nav-dropdown__panel">
+            <a href="pelayanan/index.html" class="dropdown-item">
+              <span class="dropdown-item__title">Ringkasan Layanan</span>
+              <span class="dropdown-item__desc">Seluruh kapabilitas workshop kami</span>
+            </a>
+            <a href="pelayanan/rakit-pc.html" class="dropdown-item">
+              <span class="dropdown-item__title">Rakit PC Custom</span>
+              <span class="dropdown-item__desc">Simulasi spesifikasi &amp; estimasi daya</span>
+            </a>
+            <a href="pelayanan/katalog.html" class="dropdown-item">
+              <span class="dropdown-item__title">Katalog Hardware</span>
+              <span class="dropdown-item__desc">Komponen kurasi &amp; rig siap pakai</span>
+            </a>
+            <a href="pelayanan/service.html" class="dropdown-item">
+              <span class="dropdown-item__title">Servis &amp; Diagnostik</span>
+              <span class="dropdown-item__desc">Deep cleaning, repasting &amp; repair</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="kontak.html" class="nav-link">Kontak</a>
+        <a href="pelayanan/rakit-pc.html" class="btn btn--primary">Simulasi Rakit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Asymmetric Split Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="reveal">
+          <span class="eyebrow">Atelier Hardware &amp; Custom Engineering</span>
+          <h1>Presisi Mesin Kerja &amp; Gaming Tanpa Kompromi.</h1>
+          <p class="hero__subtitle">
+            Setiap unit di GARAGE PC dirakit dengan kalkulasi termal terukur, manajemen kabel arsitektural, dan pengujian beban 24 jam sebelum berpindah ke meja Anda.
+          </p>
+          <div class="hero__actions">
+            <a href="pelayanan/rakit-pc.html" class="btn btn--primary">Mulai Simulasi Rakit</a>
+            <a href="pelayanan/katalog.html" class="btn btn--outline">Eksplorasi Katalog</a>
+          </div>
+
+          <div class="hero__metrics">
+            <div>
+              <div class="metric__value">1,420+</div>
+              <div class="metric__label">Unit Custom Terkirim</div>
+            </div>
+            <div>
+              <div class="metric__value">24 Jam</div>
+              <div class="metric__label">Thermal Burn-In Test</div>
+            </div>
+            <div>
+              <div class="metric__value">3 Tahun</div>
+              <div class="metric__label">Garansi Jasa &amp; Kabel</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__frame">
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=85" alt="Custom Dark PC Build oleh GARAGE PC" />
+            <div class="hero__frame-caption">
+              <span>BUILD #GP-2026-089 // MONOLITH RTX</span>
+              <span style="color:var(--accent)">38°C IDLE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hardware Partner Marquee -->
+    <div class="marquee" aria-label="Merek Hardware Resmi">
+      <div class="marquee__track">
+        <span class="marquee__item">NVIDIA RTX SERIES</span>
+        <span class="marquee__item">AMD RYZEN THREADRIPPER</span>
+        <span class="marquee__item">INTEL CORE ULTRA</span>
+        <span class="marquee__item">NOCTUA CHROMAX</span>
+        <span class="marquee__item">SEASONIC PRIME</span>
+        <span class="marquee__item">LIAN LI INDUSTRIAL</span>
+        <span class="marquee__item">ASUS PROART</span>
+        <span class="marquee__item">FRACTAL DESIGN</span>
+        <span class="marquee__item">NVIDIA RTX SERIES</span>
+        <span class="marquee__item">AMD RYZEN THREADRIPPER</span>
+        <span class="marquee__item">INTEL CORE ULTRA</span>
+        <span class="marquee__item">NOCTUA CHROMAX</span>
+        <span class="marquee__item">SEASONIC PRIME</span>
+        <span class="marquee__item">LIAN LI INDUSTRIAL</span>
+        <span class="marquee__item">ASUS PROART</span>
+        <span class="marquee__item">FRACTAL DESIGN</span>
+      </div>
+    </div>
+
+    <!-- Bento Grid Services & Showcase -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Kapabilitas Workshop</span>
+            <h2>Dirancang untuk Performa,<br />Dirawat dengan Presisi.</h2>
+          </div>
+          <p class="section-head__desc">
+            Dari workstation rendering 3D berpendingin sunyi hingga diagnostik komponen tingkat mikro—semua dikerjakan di satu ruang kerja terkalibrasi.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Large Feature Tile -->
+          <article class="bento-card bento-card--photo bento-span-7 reveal">
+            <img class="bento-card__bg" src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=80" alt="Workstation Custom Build" />
+            <div class="bento-card__body">
+              <span class="badge badge--accent" style="margin-bottom:14px;">Layanan Utama</span>
+              <h3>Bespoke PC Assembly</h3>
+              <p style="margin:10px 0 20px;max-width:460px;">
+                Konsultasi arsitektur komponen, custom-length braided cables, kalibrasi kurva kipas akustik rendah, hingga optimasi BIOS.
+              </p>
+              <a href="pelayanan/rakit-pc.html" class="btn btn--ghost">Buka Simulator Rakit →</a>
+            </div>
+          </article>
+
+          <!-- Vertical Spec Tile -->
+          <article class="bento-card bento-span-5 reveal">
+            <div class="bento-card__media">
+              <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=900&q=80" alt="GPU Close-Up" />
+            </div>
+            <div class="bento-card__body">
+              <span class="badge" style="margin-bottom:12px;">Kurasi Stok</span>
+              <h3>Katalog Hardware &amp; Pre-Built</h3>
+              <p style="margin:8px 0 18px;">
+                Hanya komponen resmi bergaransi distributor dengan rekam jejak reliabilitas terbaik.
+              </p>
+              <a href="pelayanan/katalog.html" class="btn btn--ghost">Lihat Katalog →</a>
+            </div>
+          </article>
+
+          <!-- Diagnostics Tile -->
+          <article class="bento-card bento-span-5 reveal">
+            <div class="bento-card__body" style="height:100%;display:flex;flex-direction:column;justify-content:space-between;">
+              <div>
+                <span class="badge" style="margin-bottom:14px;">Maintenance</span>
+                <h3>Servis, Deep Cleaning &amp; Repasting</h3>
+                <p style="margin-top:12px;">
+                  Penggantian thermal paste kelas industri (PTM7950 / Thermal Grizzly), pembersihan ultrasonik, dan penelusuran kegagalan daya.
+                </p>
+              </div>
+              <div style="margin-top:28px;padding-top:18px;border-top:var(--border);display:flex;justify-content:space-between;align-items:center;">
+                <span class="font-mono" style="font-size:0.8rem;color:var(--accent);">Mulai Rp 250.000</span>
+                <a href="pelayanan/service.html" class="btn btn--ghost">Detail Servis →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Operational Hours Tile -->
+          <article class="bento-card bento-span-7 reveal">
+            <div class="bento-card__body">
+              <span class="eyebrow">Jadwal Workshop</span>
+              <h3 style="margin-bottom:20px;">Jam Operasional &amp; Kunjungan</h3>
+              <table class="data-table">
+                <tbody>
+                  <tr>
+                    <td>Senin — Jumat</td>
+                    <td class="mono">10:00 — 20:00 WIB</td>
+                    <td style="text-align:right;"><span class="badge badge--accent">Buka</span></td>
+                  </tr>
+                  <tr>
+                    <td>Sabtu</td>
+                    <td class="mono">10:00 — 18:00 WIB</td>
+                    <td style="text-align:right;"><span class="badge badge--accent">Buka</span></td>
+                  </tr>
+                  <tr>
+                    <td>Minggu &amp; Hari Besar</td>
+                    <td class="mono">By Appointment Only</td>
+                    <td style="text-align:right;"><span class="badge">Reservasi</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Verifikasi Klien</span>
+            <h2>Dipercaya Studio Kreatif &amp; Enthusiast.</h2>
+          </div>
+          <a href="kontak.html" class="btn btn--outline">Jadwalkan Konsultasi</a>
+        </div>
+
+        <div class="catalog-grid">
+          <div class="quote-card reveal">
+            <p class="quote-card__text">
+              "Tiga workstation Unreal Engine kami dirakit di GARAGE PC. Suhu GPU saat rendering 8 jam stabil di bawah 68°C dan nyaris tidak terdengar."
+            </p>
+            <div class="quote-card__author">Raka Pradipta — Technical Director</div>
+            <div class="quote-card__rig font-mono">RIG: RTX 5090 / RYZEN 9 9950X</div>
+          </div>
+
+          <div class="quote-card reveal">
+            <p class="quote-card__text">
+              "Detail manajemen kabel di kompartemen belakang selevel pameran. Laporan stress test diberikan lengkap dalam bentuk PDF saat serah terima."
+            </p>
+            <div class="quote-card__author">Dimas Mahendra — Arsitek 3D</div>
+            <div class="quote-card__rig font-mono">RIG: PROART WORKSTATION SFF</div>
+          </div>
+
+          <div class="quote-card reveal">
+            <p class="quote-card__text">
+              "PC saya sempat mengalami random shutdown yang gagal dideteksi bengkel lain. Di sini ketemu akar masalahnya di rail 12V PSU dalam 2 jam."
+            </p>
+            <div class="quote-card__author">Nadia Kusuma — Colorist</div>
+            <div class="quote-card__rig font-mono">LAYANAN: DIAGNOSTIK &amp; REPASTE</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand__mark">GP</span>
+            <span>GARAGE PC</span>
+          </a>
+          <p class="footer__desc">
+            Workshop rakit PC custom, kurasi hardware kelas atas, dan pusat diagnostik komputer dengan standar presisi industrial.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Navigasi</h4>
+          <div class="footer__links">
+            <a href="index.html">Beranda</a>
+            <a href="tentang.html">Tentang Kami</a>
+            <a href="kontak.html">Kontak &amp; Lokasi</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Pelayanan</h4>
+          <div class="footer__links">
+            <a href="pelayanan/index.html">Semua Layanan</a>
+            <a href="pelayanan/rakit-pc.html">Simulasi Rakit PC</a>
+            <a href="pelayanan/katalog.html">Katalog Hardware</a>
+            <a href="pelayanan/service.html">Servis &amp; Diagnostik</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Workshop</h4>
+          <p class="footer__meta">Jl. Kemang Raya No. 48B, Blok Industrial<br />Jakarta Selatan 12730</p>
+          <p class="footer__meta font-mono" style="margin-top:12px;color:var(--accent);">+62 895-2101-3133</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 GARAGE PC ATELIER. ALL RIGHTS RESERVED.</span>
+        <span>BUILT WITH PRECISION // SERIAL GP-01</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Kami — GARAGE PC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand"><span class="brand__mark">GP</span><span>GARAGE PC</span></a>
+      <button class="nav-toggle" aria-label="Buka Menu"><span></span><span></span><span></span></button>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="tentang.html" class="nav-link is-active">Tentang</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown__trigger" type="button">
+            Pelayanan
+            <svg class="nav-dropdown__chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 4.5L6 8L9.5 4.5" /></svg>
+          </button>
+          <div class="nav-dropdown__panel">
+            <a href="pelayanan/index.html" class="dropdown-item"><span class="dropdown-item__title">Ringkasan Layanan</span><span class="dropdown-item__desc">Seluruh kapabilitas workshop kami</span></a>
+            <a href="pelayanan/rakit-pc.html" class="dropdown-item"><span class="dropdown-item__title">Rakit PC Custom</span><span class="dropdown-item__desc">Simulasi spesifikasi & estimasi daya</span></a>
+            <a href="pelayanan/katalog.html" class="dropdown-item"><span class="dropdown-item__title">Katalog Hardware</span><span class="dropdown-item__desc">Komponen kurasi & rig siap pakai</span></a>
+            <a href="pelayanan/service.html" class="dropdown-item"><span class="dropdown-item__title">Servis & Diagnostik</span><span class="dropdown-item__desc">Deep cleaning, repasting & repair</span></a>
+          </div>
+        </div>
+        <a href="kontak.html" class="nav-link">Kontak</a>
+        <a href="pelayanan/rakit-pc.html" class="btn btn--primary">Simulasi Rakit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container page-header__grid">
+        <div>
+          <span class="eyebrow">Profil Atelier</span>
+          <h1>Bukan Sekadar Toko Komputer. Ini Ruang Rekayasa.</h1>
+        </div>
+        <p>
+          Didirikan pada 2019 oleh para insinyur sistem dan enthusiast pendinginan, GARAGE PC lahir dari rasa frustrasi terhadap rakitan massal yang berisik, panas, dan asal terpasang.
+        </p>
+      </div>
+    </section>
+
+    <!-- Philosophy Split -->
+    <section class="section">
+      <div class="container split-layout">
+        <div class="reveal">
+          <span class="eyebrow">Filosofi Kerja</span>
+          <h2>Tiga Standar Wajib Setiap Unit.</h2>
+          <p style="margin-top:16px;">
+            Kami memperlakukan setiap PC layaknya mesin balap yang dirakit tangan—transparan dalam pemilihan komponen, terukur dalam aliran udara, dan rapi hingga ke balik panel belakang.
+          </p>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div class="card reveal">
+            <span class="font-mono" style="color:var(--accent);font-size:0.75rem;">01 / THERMAL ACOUSTICS</span>
+            <h3 style="margin:8px 0;">Senyap di Bawah Beban Penuh</h3>
+            <p>Keseimbangan tekanan udara positif dan kurva kipas khusus agar komponen bekerja dingin tanpa polusi suara.</p>
+          </div>
+          <div class="card reveal">
+            <span class="font-mono" style="color:var(--accent);font-size:0.75rem;">02 / ZERO BOTTLENECK</span>
+            <h3 style="margin:8px 0;">Alokasi Budget Rasional</h3>
+            <p>Kami tidak menjual komponen berlebihan yang tidak terpakai. Setiap rupiah diarahkan ke performa nyata sesuai workload Anda.</p>
+          </div>
+          <div class="card reveal">
+            <span class="font-mono" style="color:var(--accent);font-size:0.75rem;">03 / VERIFIED TELEMETRY</span>
+            <h3 style="margin:8px 0;">Dokumentasi Stress Test</h3>
+            <p>Setiap unit keluar disertai log suhu CPU/GPU, stabilitas RAM, dan sertifikat kalibrasi dari meja uji kami.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asymmetric Workshop Gallery -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Galeri Workshop</span>
+            <h2>Di Balik Meja Perakitan.</h2>
+          </div>
+          <span class="font-mono" style="font-size:0.78rem;color:var(--text-secondary);">ESD-SAFE BENCH // ANTI-STATIC ZONE</span>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <div class="hero__frame" style="aspect-ratio:auto;min-height:460px;">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Inspeksi Motherboard & Sirkuit" />
+            <div class="hero__frame-caption">
+              <span>BENCH 01 — DIAGNOSTIK BOARD &amp; BIOS</span>
+              <span style="color:var(--accent)">ESD PROTECTED</span>
+            </div>
+          </div>
+          <div class="gallery-stack">
+            <div class="hero__frame" style="aspect-ratio:16/10;">
+              <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=900&q=80" alt="Setup Periferal & Kalibrasi" />
+              <div class="hero__frame-caption">
+                <span>BENCH 02 — INPUT &amp; DISPLAY TEST</span>
+              </div>
+            </div>
+            <div class="hero__frame" style="aspect-ratio:16/10;">
+              <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?auto=format&fit=crop&w=900&q=80" alt="Custom Assembly Room" />
+              <div class="hero__frame-caption">
+                <span>BENCH 03 — FINAL BURN-IN RIG</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="brand"><span class="brand__mark">GP</span><span>GARAGE PC</span></a>
+          <p class="footer__desc">Workshop rakit PC custom, kurasi hardware kelas atas, dan pusat diagnostik komputer dengan standar presisi industrial.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Navigasi</h4>
+          <div class="footer__links">
+            <a href="index.html">Beranda</a>
+            <a href="tentang.html">Tentang Kami</a>
+            <a href="kontak.html">Kontak &amp; Lokasi</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Pelayanan</h4>
+          <div class="footer__links">
+            <a href="pelayanan/index.html">Semua Layanan</a>
+            <a href="pelayanan/rakit-pc.html">Simulasi Rakit PC</a>
+            <a href="pelayanan/katalog.html">Katalog Hardware</a>
+            <a href="pelayanan/service.html">Servis &amp; Diagnostik</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Workshop</h4>
+          <p class="footer__meta">Jl. Kemang Raya No. 48B, Blok Industrial<br />Jakarta Selatan 12730</p>
+          <p class="footer__meta font-mono" style="margin-top:12px;color:var(--accent);">+62 812-3456-7890</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 GARAGE PC ATELIER. ALL RIGHTS RESERVED.</span>
+        <span>BUILT WITH PRECISION // SERIAL GP-01</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+

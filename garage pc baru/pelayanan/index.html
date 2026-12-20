@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pelayanan — GARAGE PC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/global.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="../index.html" class="brand"><span class="brand__mark">GP</span><span>GARAGE PC</span></a>
+      <button class="nav-toggle" aria-label="Buka Menu"><span></span><span></span><span></span></button>
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Beranda</a>
+        <a href="../tentang.html" class="nav-link">Tentang</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown__trigger is-active" type="button">
+            Pelayanan
+            <svg class="nav-dropdown__chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 4.5L6 8L9.5 4.5" /></svg>
+          </button>
+          <div class="nav-dropdown__panel">
+            <a href="index.html" class="dropdown-item"><span class="dropdown-item__title">Ringkasan Layanan</span><span class="dropdown-item__desc">Seluruh kapabilitas workshop kami</span></a>
+            <a href="rakit-pc.html" class="dropdown-item"><span class="dropdown-item__title">Rakit PC Custom</span><span class="dropdown-item__desc">Simulasi spesifikasi & estimasi daya</span></a>
+            <a href="katalog.html" class="dropdown-item"><span class="dropdown-item__title">Katalog Hardware</span><span class="dropdown-item__desc">Komponen kurasi & rig siap pakai</span></a>
+            <a href="service.html" class="dropdown-item"><span class="dropdown-item__title">Servis & Diagnostik</span><span class="dropdown-item__desc">Deep cleaning, repasting & repair</span></a>
+          </div>
+        </div>
+        <a href="../kontak.html" class="nav-link">Kontak</a>
+        <a href="rakit-pc.html" class="btn btn--primary">Simulasi Rakit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container page-header__grid">
+        <div>
+          <span class="eyebrow">Divisi Layanan</span>
+          <h1>Ekosistem Lengkap untuk Mesin Anda.</h1>
+        </div>
+        <p>
+          Pilih divisi layanan yang sesuai: rancang konfigurasi baru dari nol, pilih hardware terkurasi, atau kembalikan performa puncak PC lama Anda.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="bento-grid">
+          <article class="bento-card bento-span-12 reveal" style="min-height:auto;">
+            <div class="bento-card__body split-layout" style="align-items:center;">
+              <div>
+                <span class="badge badge--accent" style="margin-bottom:14px;">DIVISI 01</span>
+                <h2>Rakit PC Custom &amp; Simulator</h2>
+                <p style="margin:14px 0 24px;">
+                  Bangun spesifikasi impian secara interaktif lengkap dengan kalkulasi harga transparan, estimasi konsumsi daya (TDP), dan pengecekan kompatibilitas oleh teknisi kami.
+                </p>
+                <a href="rakit-pc.html" class="btn btn--primary">Buka Simulator Rakit PC</a>
+              </div>
+              <div class="hero__frame" style="aspect-ratio:16/9;">
+                <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1000&q=80" alt="Custom PC Build" />
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-span-6 reveal">
+            <div class="bento-card__body">
+              <span class="badge" style="margin-bottom:14px;">DIVISI 02</span>
+              <h3>Katalog Hardware &amp; Pre-Built</h3>
+              <p style="margin:12px 0 24px;">
+                Daftar komponen GPU, prosesor, casing industrial, serta unit PC rakitan siap kirim yang telah melewati burn-in test.
+              </p>
+              <a href="katalog.html" class="btn btn--outline">Eksplorasi Katalog →</a>
+            </div>
+          </article>
+
+          <article class="bento-card bento-span-6 reveal">
+            <div class="bento-card__body">
+              <span class="badge" style="margin-bottom:14px;">DIVISI 03</span>
+              <h3>Servis, Cleaning &amp; Diagnostik</h3>
+              <p style="margin:12px 0 24px;">
+                Layanan perawatan berkala, penggantian thermal interface kelas atas, upgrade komponen, hingga troubleshooting kegagalan sistem.
+              </p>
+              <a href="service.html" class="btn btn--outline">Lihat Paket Servis →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="../index.html" class="brand"><span class="brand__mark">GP</span><span>GARAGE PC</span></a>
+          <p class="footer__desc">Workshop rakit PC custom, kurasi hardware kelas atas, dan pusat diagnostik komputer dengan standar presisi industrial.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Navigasi</h4>
+          <div class="footer__links">
+            <a href="../index.html">Beranda</a>
+            <a href="../tentang.html">Tentang Kami</a>
+            <a href="../kontak.html">Kontak &amp; Lokasi</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Pelayanan</h4>
+          <div class="footer__links">
+            <a href="index.html">Semua Layanan</a>
+            <a href="rakit-pc.html">Simulasi Rakit PC</a>
+            <a href="katalog.html">Katalog Hardware</a>
+            <a href="service.html">Servis &amp; Diagnostik</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Workshop</h4>
+          <p class="footer__meta">Jl. Kemang Raya No. 48B, Blok Industrial<br />Jakarta Selatan 12730</p>
+          <p class="footer__meta font-mono" style="margin-top:12px;color:var(--accent);">+62 812-3456-7890</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 GARAGE PC ATELIER. ALL RIGHTS RESERVED.</span>
+        <span>BUILT WITH PRECISION // SERIAL GP-01</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak &amp; Konsultasi — GARAGE PC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/layout.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">GP</span>
+        <span>GARAGE PC</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Buka Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="tentang.html" class="nav-link">Tentang</a>
+
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown__trigger" type="button">
+            Pelayanan
+            <svg class="nav-dropdown__chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M2.5 4.5L6 8L9.5 4.5" />
+            </svg>
+          </button>
+          <div class="nav-dropdown__panel">
+            <a href="pelayanan/index.html" class="dropdown-item">
+              <span class="dropdown-item__title">Ringkasan Layanan</span>
+              <span class="dropdown-item__desc">Seluruh kapabilitas workshop kami</span>
+            </a>
+            <a href="pelayanan/rakit-pc.html" class="dropdown-item">
+              <span class="dropdown-item__title">Rakit PC Custom</span>
+              <span class="dropdown-item__desc">Simulasi spesifikasi &amp; estimasi daya</span>
+            </a>
+            <a href="pelayanan/katalog.html" class="dropdown-item">
+              <span class="dropdown-item__title">Katalog Hardware</span>
+              <span class="dropdown-item__desc">Komponen kurasi &amp; rig siap pakai</span>
+            </a>
+            <a href="pelayanan/service.html" class="dropdown-item">
+              <span class="dropdown-item__title">Servis &amp; Diagnostik</span>
+              <span class="dropdown-item__desc">Deep cleaning, repasting &amp; repair</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="kontak.html" class="nav-link is-active">Kontak</a>
+        <a href="pelayanan/rakit-pc.html" class="btn btn--primary">Simulasi Rakit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container page-header__grid">
+        <div>
+          <span class="eyebrow">Direct Concierge</span>
+          <h1>Diskusikan Spesifikasi Anda.</h1>
+        </div>
+        <p>
+          Sampaikan kebutuhan software, target resolusi, atau kendala mesin Anda. Teknisi senior kami merespons langsung melalui WhatsApp pada jam kerja.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-layout">
+        <!-- Info Column -->
+        <div style="display:flex;flex-direction:column;gap:24px;">
+          <div class="card">
+            <span class="eyebrow">Lokasi Workshop</span>
+            <h3>GARAGE PC Atelier</h3>
+            <p style="margin-top:10px;">Jl. Kemang Raya No. 48B, Blok Industrial<br />Jakarta Selatan, DKI Jakarta 12730</p>
+            <div style="margin-top:24px;padding-top:18px;border-top:var(--border);display:grid;gap:10px;">
+              <div class="font-mono" style="font-size:0.82rem;color:var(--text-secondary);">WHATSAPP: <span style="color:var(--accent);">+62 895-2101-3133</span></div>
+              <div class="font-mono" style="font-size:0.82rem;color:var(--text-secondary);">EMAIL: <span style="color:var(--text-primary);">concierge@garagepc.id</span></div>
+              <div class="font-mono" style="font-size:0.82rem;color:var(--text-secondary);">KOORDINAT: <span style="color:var(--text-muted);">-6.2607, 106.8133</span></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="eyebrow">Akses Cepat</span>
+            <p style="margin-bottom:18px;">Ingin langsung berkonsultasi tanpa mengisi formulir?</p>
+            <a href="https://wa.me/6289521013133?text=Halo%20GARAGE%20PC%2C%20saya%20ingin%20konsultasi%20mengenai%20PC." target="_blank" class="btn btn--outline btn--full">Chat WhatsApp Langsung →</a>
+          </div>
+        </div>
+
+        <!-- Consultation Form -->
+        <div class="card">
+          <span class="eyebrow">Formulir Brief</span>
+          <h3 style="margin-bottom:24px;">Kirim Detail Kebutuhan</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label class="form-label" for="nama">Nama Lengkap</label>
+              <input type="text" id="nama" class="form-control" placeholder="Contoh: Hendra Wijaya" required />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="layanan">Kategori Layanan</label>
+              <select id="layanan" class="form-select">
+                <option value="Rakit PC Custom (Gaming / Workstation)">Rakit PC Custom (Gaming / Workstation)</option>
+                <option value="Pengadaan PC Kantor / Studio">Pengadaan PC Kantor / Studio</option>
+                <option value="Pembelian Hardware Katalog">Pembelian Hardware Katalog</option>
+                <option value="Servis, Cleaning & Diagnostik">Servis, Cleaning &amp; Diagnostik</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="budget">Estimasi Anggaran</label>
+              <select id="budget" class="form-select">
+                <option value="Rp 15 Juta – Rp 25 Juta">Rp 15 Juta – Rp 25 Juta</option>
+                <option value="Rp 25 Juta – Rp 45 Juta">Rp 25 Juta – Rp 45 Juta</option>
+                <option value="Rp 45 Juta – Rp 80 Juta">Rp 45 Juta – Rp 80 Juta</option>
+                <option value="Di atas Rp 80 Juta (Extreme / AI Workstation)">Di atas Rp 80 Juta (Extreme / AI Workstation)</option>
+                <option value="Khusus Servis / Upgrade">Khusus Servis / Upgrade</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="pesan">Catatan Teknis / Software Utama</label>
+              <textarea id="pesan" class="form-control" placeholder="Sebutkan software yang dipakai (Blender, Premiere, AI local, AAA 4K) atau kendala perangkat Anda..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Kirim Brief via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand__mark">GP</span>
+            <span>GARAGE PC</span>
+          </a>
+          <p class="footer__desc">
+            Workshop rakit PC custom, kurasi hardware kelas atas, dan pusat diagnostik komputer dengan standar presisi industrial.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Navigasi</h4>
+          <div class="footer__links">
+            <a href="index.html">Beranda</a>
+            <a href="tentang.html">Tentang Kami</a>
+            <a href="kontak.html">Kontak &amp; Lokasi</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Pelayanan</h4>
+          <div class="footer__links">
+            <a href="pelayanan/index.html">Semua Layanan</a>
+            <a href="pelayanan/rakit-pc.html">Simulasi Rakit PC</a>
+            <a href="pelayanan/katalog.html">Katalog Hardware</a>
+            <a href="pelayanan/service.html">Servis &amp; Diagnostik</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Workshop</h4>
+          <p class="footer__meta">Jl. Kemang Raya No. 48B, Blok Industrial<br />Jakarta Selatan 12730</p>
+          <p class="footer__meta font-mono" style="margin-top:12px;color:var(--accent);">+62 895-2101-3133</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 GARAGE PC ATELIER. ALL RIGHTS RESERVED.</span>
+        <span>BUILT WITH PRECISION // SERIAL GP-01</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

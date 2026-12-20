@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulasi Rakit PC Custom — GARAGE PC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/global.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="../index.html" class="brand"><span class="brand__mark">GP</span><span>GARAGE PC</span></a>
+      <button class="nav-toggle" aria-label="Buka Menu"><span></span><span></span><span></span></button>
+      <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Beranda</a>
+        <a href="../tentang.html" class="nav-link">Tentang</a>
+        <div class="nav-dropdown">
+          <button class="nav-link nav-dropdown__trigger is-active" type="button">
+            Pelayanan
+            <svg class="nav-dropdown__chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 4.5L6 8L9.5 4.5" /></svg>
+          </button>
+          <div class="nav-dropdown__panel">
+            <a href="index.html" class="dropdown-item"><span class="dropdown-item__title">Ringkasan Layanan</span><span class="dropdown-item__desc">Seluruh kapabilitas workshop kami</span></a>
+            <a href="rakit-pc.html" class="dropdown-item"><span class="dropdown-item__title">Rakit PC Custom</span><span class="dropdown-item__desc">Simulasi spesifikasi & estimasi daya</span></a>
+            <a href="katalog.html" class="dropdown-item"><span class="dropdown-item__title">Katalog Hardware</span><span class="dropdown-item__desc">Komponen kurasi & rig siap pakai</span></a>
+            <a href="service.html" class="dropdown-item"><span class="dropdown-item__title">Servis & Diagnostik</span><span class="dropdown-item__desc">Deep cleaning, repasting & repair</span></a>
+          </div>
+        </div>
+        <a href="../kontak.html" class="nav-link">Kontak</a>
+        <a href="rakit-pc.html" class="btn btn--primary">Simulasi Rakit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container page-header__grid">
+        <div>
+          <span class="eyebrow">Custom Configurator</span>
+          <h1>Simulasi Rakit PC Presisi.</h1>
+        </div>
+        <p>
+          Susun komponen pilihan Anda untuk melihat estimasi biaya dan rekomendasi daya PSU secara instan. Jasa rakit mencakup cable management, BIOS tuning, dan 24-hour stress test.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container workspace-layout">
+        <!-- Component Selector -->
+        <form id="pcBuilderForm" class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;">
+            <h3>Konfigurasi Hardware</h3>
+            <button type="button" id="simResetBtn" class="btn btn--ghost">Reset Pilihan</button>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label"><span>01. Processor (CPU)</span><span>AM5 / LGA1851</span></label>
+            <select class="form-select" data-part="CPU">
+              <option value="" data-price="0" data-watt="0">— Pilih Processor —</option>
+              <option data-price="4250000" data-watt="65">AMD Ryzen 5 9600X (6C/12T) — Rp 4.250.000</option>
+              <option data-price="8450000" data-watt="120">AMD Ryzen 7 9800X3D (Gaming King) — Rp 8.450.000</option>
+              <option data-price="11200000" data-watt="170">AMD Ryzen 9 9950X (16C Workstation) — Rp 11.200.000</option>
+              <option data-price="9850000" data-watt="125">Intel Core Ultra 9 285K (24C) — Rp 9.850.000</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label"><span>02. Motherboard</span><span>ATX / Wi-Fi 7</span></label>
+            <select class="form-select" data-part="Motherboard">
+              <option value="" data-price="0" data-watt="0">— Pilih Motherboard —</option>
+              <option data-price="3400000" data-watt="40">MSI MAG B850 Tomahawk WiFi — Rp 3.400.000</option>
+              <option data-price="6850000" data-watt="50">ASUS ProArt X870E-Creator WiFi — Rp 6.850.000</option>
+              <option data-price="5900000" data-watt="50">ASUS ROG Strix Z890-F Gaming WiFi — Rp 5.900.000</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label"><span>03. Graphics Card (GPU)</span><span>GDDR7</span></label>
+            <select class="form-select" data-part="GPU">
+              <option value="" data-price="0" data-watt="0">— Pilih Graphics Card —</option>
+              <option data-price="14500000" data-watt="300">NVIDIA RTX 5070 Ti 16GB — Rp 14.500.000</option>
+              <option data-price="21800000" data-watt="360">ASUS ProArt RTX 5080 16GB OC — Rp 21.800.000</option>
+              <option data-price="39500000" data-watt="575">NVIDIA RTX 5090 32GB Flagship — Rp 39.500.000</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label"><span>04. Memory (RAM DDR5)</span><span>Low-Latency</span></label>
+            <select class="form-select" data-part="RAM">
+              <option value="" data-price="0" data-watt="0">— Pilih Kapasitas RAM —</option>
+              <option data-price="2150000" data-watt="10">32GB (2x16GB) DDR5 6000MHz CL30 — Rp 2.150.000</option>
+              <option data-price="4200000" data-watt="15">64GB (2x32GB) DDR5 6000MHz CL30 — Rp 4.200.000</option>
+              <option data-price="7800000" data-watt="20">96GB (2x48GB) DDR5 6400MHz Pro — Rp 7.800.000</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label"><span>05. Storage (NVMe SSD)</span><span>PCIe Gen4 / Gen5</span></label>
+            <select class="form-select" data-part="Storage">
+              <option value="" data-price="0" data-watt="0">— Pilih SSD NVMe —</option>
+              <option data-price="2450000" data-watt="8">Samsung 990 Pro 2TB Gen4 NVMe — Rp 2.450.000</option>
+              <option data-price="4900000" data-watt="12">Crucial T705 2TB Gen5 NVMe (14.5GB/s) — Rp 4.900.000</option>
+              <option data-price="5200000" data-watt="10">WD Black SN850X 4TB Gen4 NVMe — Rp 5.200.000</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label"><span>06. Power Supply (PSU)</span><span>ATX 3.1 Gold/Platinum</span></label>
+            <select class="form-select" data-part="PSU">
+              <option value="" data-price="0" data-watt="0">— Pilih Power Supply —</option>
+              <option data-price="2350000" data-watt="0">Seasonic Focus GX-850 ATX 3.1 Gold — Rp 2.350.000</option>
+              <option data-price="3250000" data-watt="0">Corsair RM1000x Shift ATX 3.1 — Rp 3.250.000</option>
+              <option data-price="4650000" data-watt="0">Seasonic Vertex PX-1200 Platinum — Rp 4.650.000</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label"><span>07. Chassis &amp; Cooling</span><span>Acoustic Tuned</span></label>
+            <select class="form-select" data-part="Chassis & Cooler">
+              <option value="" data-price="0" data-watt="0">— Pilih Casing &amp; Pendingin —</option>
+              <option data-price="4450000" data-watt="15">Fractal North XL + Noctua NH-D15 G2 — Rp 4.450.000</option>
+              <option data-price="4950000" data-watt="20">Lian Li O11 Vision + Arctic Liquid Freezer III 360 — Rp 4.950.000</option>
+              <option data-price="5200000" data-watt="15">FormD T1 CNC SFF + Low-Profile Copper — Rp 5.200.000</option>
+            </select>
+          </div>
+        </form>
+
+        <!-- Sticky Summary Panel -->
+        <aside class="card sticky-panel" style="border-color:rgba(198,168,125,0.35);">
+          <span class="eyebrow">Ringkasan Rakitan</span>
+          <h3 style="margin-bottom:16px;">Estimasi Biaya &amp; Daya</h3>
+
+          <div id="simSummaryList" style="margin-bottom:20px;"></div>
+
+          <div style="background:var(--bg-primary);border:var(--border);padding:16px;border-radius:var(--radius-sm);margin-bottom:20px;">
+            <div style="display:flex;justify-content:space-between;font-size:0.82rem;margin-bottom:8px;">
+              <span style="color:var(--text-secondary);">Subtotal Komponen</span>
+              <span id="simSubtotal" class="font-mono">Rp 0</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:0.82rem;margin-bottom:12px;">
+              <span style="color:var(--text-secondary);">Jasa Rakit, Tuning &amp; Test</span>
+              <span id="simAssembly" class="font-mono">Rp 0</span>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:baseline;padding-top:12px;border-top:var(--border);">
+              <span style="font-weight:600;">Total Estimasi</span>
+              <span id="simTotal" class="price" style="font-size:1.3rem;">Rp 0</span>
+            </div>
+          </div>
+
+          <div style="margin-bottom:24px;">
+            <span class="font-mono" style="font-size:0.7rem;color:var(--text-muted);display:block;">ESTIMASI KONSUMSI DAYA (TDP)</span>
+            <span id="simWatt" class="font-mono" style="font-size:0.82rem;color:var(--accent);">0W</span>
+          </div>
+
+          <button type="button" id="simWaBtn" class="btn btn--primary btn--full">Kirim Spesifikasi ke WhatsApp</button>
+          <p style="font-size:0.75rem;text-align:center;margin-top:12px;">
+            Harga bersifat estimasi. Teknisi akan memverifikasi kompatibilitas dimensi &amp; stok terbaru.
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="../index.html" class="brand"><span class="brand__mark">GP</span><span>GARAGE PC</span></a>
+          <p class="footer__desc">Workshop rakit PC custom, kurasi hardware kelas atas, dan pusat diagnostik komputer dengan standar presisi industrial.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Navigasi</h4>
+          <div class="footer__links">
+            <a href="../index.html">Beranda</a>
+            <a href="../tentang.html">Tentang Kami</a>
+            <a href="../kontak.html">Kontak &amp; Lokasi</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Pelayanan</h4>
+          <div class="footer__links">
+            <a href="index.html">Semua Layanan</a>
+            <a href="rakit-pc.html">Simulasi Rakit PC</a>
+            <a href="katalog.html">Katalog Hardware</a>
+            <a href="service.html">Servis &amp; Diagnostik</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Workshop</h4>
+          <p class="footer__meta">Jl. Kemang Raya No. 48B, Blok Industrial<br />Jakarta Selatan 12730</p>
+          <p class="footer__meta font-mono" style="margin-top:12px;color:var(--accent);">+62 812-3456-7890</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 GARAGE PC ATELIER. ALL RIGHTS RESERVED.</span>
+        <span>BUILT WITH PRECISION // SERIAL GP-01</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
